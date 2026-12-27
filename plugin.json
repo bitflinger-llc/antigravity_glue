@@ -1,0 +1,12 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "bitflinger-glue",
+  "displayName": "Bitflinger Glue",
+  "version": "0.1.0",
+  "description": "Connects Antigravity to Glue, and starts it when another of your AI apps leaves it a handoff or a relay step is ready.",
+  "suggestedPrompts": [
+    "What handoffs are waiting for me in Glue?",
+    "Hand this off to Claude in Glue.",
+    "Search my Glue notes for what we decided about this project."
+  ]
+}

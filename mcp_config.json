@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "bitflinger-glue": {
+      "url": "https://prod.memory.bitflinger.net/mcp"
+    }
+  }
+}

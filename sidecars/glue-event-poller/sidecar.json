@@ -1,0 +1,17 @@
+{
+  "display_name": "Glue event poller",
+  "description": "Asks Glue every 30 seconds whether a handoff or relay step is waiting for Antigravity, and starts a conversation when one is.",
+  "command": "python3",
+  "args": ["glue_event_poller.py"],
+  "restart_policy": "always",
+  "agent_permissions": {
+    "access_grants": [
+      "mcp(bitflinger-glue_bitflinger-glue/relay_check)",
+      "mcp(bitflinger-glue_bitflinger-glue/relay_done)",
+      "mcp(bitflinger-glue_bitflinger-glue/get_context)",
+      "mcp(bitflinger-glue_bitflinger-glue/read_note)",
+      "mcp(bitflinger-glue_bitflinger-glue/search)",
+      "mcp(bitflinger-glue_bitflinger-glue/hand_off)"
+    ]
+  }
+}
